@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* quick test so you can see it working */
+@import "tailwindcss";
+html, body, #root {
+  background-color: white !important;
+}
